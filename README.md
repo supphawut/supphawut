@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=auto&height=120&section=header&text=สวัสดีครับ%20ยินดีต้อนรับสู่โปรไฟล์ของผม!&fontSize=30&fontAlignY=50" alt="Header" />
 
 
-<h1 align="center">สวัสดีครับ 👋 ผมชื่อ[ศุภวุฒิ บานสูงเนิน / กล้า </h1>
+<h1 align="center">สวัสดีครับ 👋 ผมชื่อ ศุภวุฒิ บานสูงเนิน / กล้า </h1>
 <h3 align="center">💻 ตำแหน่งงาน หรือ สิ่งที่คุณสนใจ เช่น software tester</h3>
 
 ---
